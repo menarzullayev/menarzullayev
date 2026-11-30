@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "cf": {
     "rating": 2013,
     "max": 2013,
@@ -393,18 +393,18 @@
         2013
       ]
     ],
-    "asof": "2026-11-29",
+    "asof": "2026-11-30",
     "stale": false
   },
   "lc": {
     "rating": 2281,
     "top": "0.6%",
-    "asof": "2026-11-29",
+    "asof": "2026-11-30",
     "stale": false
   },
   "activity": {
-    "total": 3276,
-    "asof": "2026-11-29",
+    "total": 3292,
+    "asof": "2026-11-30",
     "stale": false,
     "months": [
       [
@@ -453,7 +453,7 @@
       ],
       [
         "N",
-        1304
+        1320
       ]
     ]
   },
@@ -481,33 +481,33 @@
     {
       "label": "bot-platform",
       "ok": true,
-      "asof": "2026-11-28"
+      "asof": "2026-11-29"
     },
     {
       "label": "cpstands",
       "ok": true,
-      "asof": "2026-11-29"
+      "asof": "2026-11-30"
     },
     {
       "label": "rankwant · CI",
       "ok": true,
-      "asof": "2026-11-26"
+      "asof": "2026-11-30"
     },
     {
       "label": "rankwant · Nightly",
       "ok": true,
-      "asof": "2026-11-29"
+      "asof": "2026-11-30"
     }
   ],
   "evidence": [
     {
       "repo": "rankwant",
-      "commits": 1065,
+      "commits": 1066,
       "tests": 228,
       "decisions": 227,
       "workflows": 9,
       "docs": 834,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "stale": false
     },
     {
@@ -517,7 +517,7 @@
       "decisions": 79,
       "workflows": 1,
       "docs": 278,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "stale": false
     },
     {
@@ -527,30 +527,30 @@
       "decisions": 0,
       "workflows": 2,
       "docs": 74,
-      "asof": "2026-11-29",
+      "asof": "2026-11-30",
       "stale": false
     }
   ],
   "commits": [
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "repo": "rankwant",
-      "msg": "chore(deps-dev): bump ruff from 0.17.5 to 0.17.6 in /apps/api in the pip-minor-patch group (#635)"
+      "msg": "chore(db): move to PostgreSQL 18; give the redis service a volume (#640)"
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "repo": "cpstands",
-      "msg": "chore(deps): upgrade Python dependencies to latest releases (#27)"
+      "msg": "chore: move to Python 3.15, Node 26 and a PostgreSQL 18 dev database (#29)"
     },
     {
       "date": "2026-11-29",
       "repo": "tulporgo",
-      "msg": "chore(deps): upgrade all Python dependencies to latest releases"
+      "msg": "chore(release): Node and stack upgrades (#1)"
     },
     {
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "repo": "bot-platform",
-      "msg": "test: use BotFullInfo for fake botInfo (grammY 1.48 types)"
+      "msg": "chore(deps): upgrade Worker dependencies to latest releases"
     }
   ]
 }
