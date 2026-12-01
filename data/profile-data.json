@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "cf": {
     "rating": 2013,
     "max": 2013,
@@ -393,67 +393,67 @@
         2013
       ]
     ],
-    "asof": "2026-11-30",
+    "asof": "2026-12-01",
     "stale": false
   },
   "lc": {
     "rating": 2281,
     "top": "0.6%",
-    "asof": "2026-11-30",
+    "asof": "2026-12-01",
     "stale": false
   },
   "activity": {
-    "total": 3292,
-    "asof": "2026-11-30",
+    "total": 9868,
+    "asof": "2026-12-01",
     "stale": false,
     "months": [
       [
-        "D",
-        4
-      ],
-      [
         "J",
-        1
+        18
       ],
       [
         "F",
-        0
+        2
       ],
       [
         "M",
-        0
+        14
       ],
       [
         "A",
-        0
+        513
       ],
       [
         "M",
-        113
+        1005
       ],
       [
         "J",
-        72
+        1065
       ],
       [
         "J",
-        3
+        938
       ],
       [
         "A",
-        0
+        94
       ],
       [
         "S",
-        1155
+        1518
       ],
       [
         "O",
-        624
+        1394
       ],
       [
         "N",
-        1320
+        3190
+      ],
+      [
+        "D",
+        86
       ]
     ]
   },
@@ -491,23 +491,23 @@
     {
       "label": "rankwant · CI",
       "ok": true,
-      "asof": "2026-11-30"
+      "asof": "2026-12-01"
     },
     {
       "label": "rankwant · Nightly",
       "ok": true,
-      "asof": "2026-11-30"
+      "asof": "2026-12-01"
     }
   ],
   "evidence": [
     {
       "repo": "rankwant",
-      "commits": 1066,
-      "tests": 228,
+      "commits": 1068,
+      "tests": 229,
       "decisions": 227,
       "workflows": 9,
       "docs": 834,
-      "asof": "2026-11-30",
+      "asof": "2026-12-01",
       "stale": false
     },
     {
@@ -517,7 +517,7 @@
       "decisions": 79,
       "workflows": 1,
       "docs": 278,
-      "asof": "2026-11-30",
+      "asof": "2026-12-01",
       "stale": false
     },
     {
@@ -527,15 +527,15 @@
       "decisions": 0,
       "workflows": 2,
       "docs": 74,
-      "asof": "2026-11-30",
+      "asof": "2026-12-01",
       "stale": false
     }
   ],
   "commits": [
     {
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "repo": "rankwant",
-      "msg": "chore(db): move to PostgreSQL 18; give the redis service a volume (#640)"
+      "msg": "fix(tts): accept readiness only from the server the supervisor started (#642)"
     },
     {
       "date": "2026-11-30",
