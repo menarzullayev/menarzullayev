@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "cf": {
     "rating": 2013,
     "max": 2013,
@@ -393,23 +393,23 @@
         2013
       ]
     ],
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "stale": false
   },
   "lc": {
     "rating": 2281,
     "top": "0.6%",
-    "asof": "2026-12-03",
+    "asof": "2026-12-04",
     "stale": false
   },
   "activity": {
-    "total": 10006,
-    "asof": "2026-12-03",
+    "total": 15888,
+    "asof": "2026-12-04",
     "stale": false,
     "months": [
       [
         "J",
-        18
+        19
       ],
       [
         "F",
@@ -421,62 +421,62 @@
       ],
       [
         "A",
-        513
+        745
       ],
       [
         "M",
-        1005
+        1653
       ],
       [
         "J",
-        1065
+        1464
       ],
       [
         "J",
-        938
+        1897
       ],
       [
         "A",
-        94
+        143
       ],
       [
         "S",
-        1518
+        2563
       ],
       [
         "O",
-        1394
+        2063
       ],
       [
         "N",
-        3190
+        4772
       ],
       [
         "D",
-        224
+        522
       ]
     ]
   },
   "ci": [
     {
       "label": "hisobox",
-      "ok": true,
-      "asof": "2026-11-25"
+      "ok": false,
+      "asof": "2026-12-03"
     },
     {
       "label": "project-alpha",
       "ok": true,
-      "asof": "2026-10-06"
+      "asof": "2026-12-03"
     },
     {
       "label": "agent-verification-study",
       "ok": true,
-      "asof": "2026-11-15"
+      "asof": "2026-12-03"
     },
     {
       "label": "tulporgo",
       "ok": true,
-      "asof": "2026-11-29"
+      "asof": "2026-12-03"
     },
     {
       "label": "bot-platform",
@@ -486,17 +486,17 @@
     {
       "label": "cpstands",
       "ok": true,
-      "asof": "2026-11-30"
+      "asof": "2026-12-03"
     },
     {
       "label": "rankwant · CI",
       "ok": true,
-      "asof": "2026-12-01"
+      "asof": "2026-12-03"
     },
     {
       "label": "rankwant · Nightly",
       "ok": true,
-      "asof": "2026-12-02"
+      "asof": "2026-12-04"
     }
   ],
   "evidence": [
@@ -507,7 +507,7 @@
       "decisions": 227,
       "workflows": 9,
       "docs": 834,
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -517,7 +517,7 @@
       "decisions": 79,
       "workflows": 1,
       "docs": 278,
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     },
     {
@@ -527,7 +527,7 @@
       "decisions": 0,
       "workflows": 2,
       "docs": 74,
-      "asof": "2026-12-03",
+      "asof": "2026-12-04",
       "stale": false
     }
   ],
