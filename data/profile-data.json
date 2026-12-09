@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "cf": {
     "rating": 2013,
     "max": 2013,
@@ -393,18 +393,18 @@
         2013
       ]
     ],
-    "asof": "2026-12-08",
+    "asof": "2026-12-09",
     "stale": false
   },
   "lc": {
     "rating": 2281,
     "top": "0.6%",
-    "asof": "2026-12-08",
+    "asof": "2026-12-09",
     "stale": false
   },
   "activity": {
-    "total": 16806,
-    "asof": "2026-12-08",
+    "total": 17674,
+    "asof": "2026-12-09",
     "stale": false,
     "months": [
       [
@@ -441,7 +441,7 @@
       ],
       [
         "S",
-        2553
+        2552
       ],
       [
         "O",
@@ -453,7 +453,7 @@
       ],
       [
         "D",
-        1575
+        2444
       ]
     ]
   },
@@ -476,12 +476,12 @@
     {
       "label": "tulporgo",
       "ok": true,
-      "asof": "2026-12-07"
+      "asof": "2026-12-09"
     },
     {
       "label": "bot-platform",
       "ok": true,
-      "asof": "2026-12-07"
+      "asof": "2026-12-08"
     },
     {
       "label": "cpstands",
@@ -495,8 +495,8 @@
     },
     {
       "label": "rankwant · Nightly",
-      "ok": true,
-      "asof": "2026-12-08"
+      "ok": false,
+      "asof": "2026-12-09"
     }
   ],
   "evidence": [
@@ -507,7 +507,7 @@
       "decisions": 227,
       "workflows": 9,
       "docs": 834,
-      "asof": "2026-12-08",
+      "asof": "2026-12-09",
       "stale": false
     },
     {
@@ -517,7 +517,7 @@
       "decisions": 79,
       "workflows": 1,
       "docs": 278,
-      "asof": "2026-12-08",
+      "asof": "2026-12-09",
       "stale": false
     },
     {
@@ -527,30 +527,30 @@
       "decisions": 0,
       "workflows": 2,
       "docs": 74,
-      "asof": "2026-12-08",
+      "asof": "2026-12-09",
       "stale": false
     }
   ],
   "commits": [
+    {
+      "date": "2026-12-09",
+      "repo": "tulporgo",
+      "msg": "test: dispose test-owned engines on failure paths (aiosqlite leak hygiene) (#17)"
+    },
+    {
+      "date": "2026-12-08",
+      "repo": "bot-platform",
+      "msg": "chore: add proprietary LICENSE (all rights reserved) (#6)"
+    },
     {
       "date": "2026-12-07",
       "repo": "cpstands",
       "msg": "ci: remove the self-hosted deploy workflow (ADR-015 superseded) (#32)"
     },
     {
-      "date": "2026-12-07",
-      "repo": "tulporgo",
-      "msg": "chore(runtime): pin Python 3.14, the portfolio standard (decision 0006) (#2)"
-    },
-    {
       "date": "2026-12-01",
       "repo": "rankwant",
       "msg": "fix(tts): accept readiness only from the server the supervisor started (#642)"
-    },
-    {
-      "date": "2026-11-29",
-      "repo": "bot-platform",
-      "msg": "chore(deps): upgrade Worker dependencies to latest releases"
     }
   ]
 }
