@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "cf": {
     "rating": 2013,
     "max": 2013,
@@ -393,39 +393,39 @@
         2013
       ]
     ],
-    "asof": "2026-12-09",
+    "asof": "2026-12-10",
     "stale": false
   },
   "lc": {
     "rating": 2281,
     "top": "0.6%",
-    "asof": "2026-12-09",
+    "asof": "2026-12-10",
     "stale": false
   },
   "activity": {
-    "total": 17674,
-    "asof": "2026-12-09",
+    "total": 17903,
+    "asof": "2026-12-10",
     "stale": false,
     "months": [
       [
         "J",
-        19
+        12
       ],
       [
         "F",
-        2
+        1
       ],
       [
         "M",
-        14
+        11
       ],
       [
         "A",
-        745
+        743
       ],
       [
         "M",
-        1602
+        1482
       ],
       [
         "J",
@@ -441,19 +441,19 @@
       ],
       [
         "S",
-        2552
+        2551
       ],
       [
         "O",
-        2063
+        1987
       ],
       [
         "N",
-        4774
+        4729
       ],
       [
         "D",
-        2444
+        2928
       ]
     ]
   },
@@ -475,13 +475,13 @@
     },
     {
       "label": "tulporgo",
-      "ok": true,
-      "asof": "2026-12-09"
+      "ok": false,
+      "asof": "2026-12-10"
     },
     {
       "label": "bot-platform",
       "ok": true,
-      "asof": "2026-12-08"
+      "asof": "2026-12-10"
     },
     {
       "label": "cpstands",
@@ -495,8 +495,8 @@
     },
     {
       "label": "rankwant · Nightly",
-      "ok": false,
-      "asof": "2026-12-09"
+      "ok": true,
+      "asof": "2026-12-10"
     }
   ],
   "evidence": [
@@ -507,7 +507,7 @@
       "decisions": 227,
       "workflows": 9,
       "docs": 834,
-      "asof": "2026-12-09",
+      "asof": "2026-12-10",
       "stale": false
     },
     {
@@ -517,7 +517,7 @@
       "decisions": 79,
       "workflows": 1,
       "docs": 278,
-      "asof": "2026-12-09",
+      "asof": "2026-12-10",
       "stale": false
     },
     {
@@ -527,20 +527,20 @@
       "decisions": 0,
       "workflows": 2,
       "docs": 74,
-      "asof": "2026-12-09",
+      "asof": "2026-12-10",
       "stale": false
     }
   ],
   "commits": [
     {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "repo": "tulporgo",
-      "msg": "test: dispose test-owned engines on failure paths (aiosqlite leak hygiene) (#17)"
+      "msg": "test(userbot): characterize session encryption and the phone login state machine (#42)"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-10",
       "repo": "bot-platform",
-      "msg": "chore: add proprietary LICENSE (all rights reserved) (#6)"
+      "msg": "chore(lint): ESLint covers the Mini App and the site with the worker's rules (#12)"
     },
     {
       "date": "2026-12-07",
