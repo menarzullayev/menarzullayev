@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "cf": {
     "rating": 2013,
     "max": 2013,
@@ -393,18 +393,18 @@
         2013
       ]
     ],
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "stale": false
   },
   "lc": {
     "rating": 2281,
     "top": "0.6%",
-    "asof": "2026-12-17",
+    "asof": "2026-12-18",
     "stale": false
   },
   "activity": {
-    "total": 19445,
-    "asof": "2026-12-17",
+    "total": 19549,
+    "asof": "2026-12-18",
     "stale": false,
     "months": [
       [
@@ -453,7 +453,7 @@
       ],
       [
         "D",
-        4355
+        4459
       ]
     ]
   },
@@ -491,12 +491,12 @@
     {
       "label": "rankwant · CI",
       "ok": true,
-      "asof": "2026-12-03"
+      "asof": "2026-10-29"
     },
     {
       "label": "rankwant · Nightly",
       "ok": true,
-      "asof": "2026-12-17"
+      "asof": "2026-12-18"
     }
   ],
   "evidence": [
@@ -507,7 +507,7 @@
       "decisions": 227,
       "workflows": 9,
       "docs": 834,
-      "asof": "2026-12-17",
+      "asof": "2026-12-18",
       "stale": false
     },
     {
@@ -517,7 +517,7 @@
       "decisions": 79,
       "workflows": 1,
       "docs": 278,
-      "asof": "2026-12-17",
+      "asof": "2026-12-18",
       "stale": false
     },
     {
@@ -527,7 +527,7 @@
       "decisions": 0,
       "workflows": 2,
       "docs": 74,
-      "asof": "2026-12-17",
+      "asof": "2026-12-18",
       "stale": false
     }
   ],
