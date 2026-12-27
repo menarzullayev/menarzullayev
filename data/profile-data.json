@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "cf": {
     "rating": 2013,
     "max": 2013,
@@ -393,18 +393,18 @@
         2013
       ]
     ],
-    "asof": "2026-12-26",
+    "asof": "2026-12-27",
     "stale": false
   },
   "lc": {
     "rating": 2281,
     "top": "0.6%",
-    "asof": "2026-12-26",
+    "asof": "2026-12-27",
     "stale": false
   },
   "activity": {
-    "total": 20821,
-    "asof": "2026-12-26",
+    "total": 21361,
+    "asof": "2026-12-27",
     "stale": false,
     "months": [
       [
@@ -445,7 +445,7 @@
       ],
       [
         "O",
-        1987
+        1986
       ],
       [
         "N",
@@ -453,7 +453,7 @@
       ],
       [
         "D",
-        5737
+        6278
       ]
     ]
   },
@@ -476,7 +476,7 @@
     {
       "label": "tulporgo",
       "ok": true,
-      "asof": "2026-12-11"
+      "asof": "2026-12-26"
     },
     {
       "label": "bot-platform",
@@ -486,7 +486,7 @@
     {
       "label": "cpstands",
       "ok": true,
-      "asof": "2026-12-07"
+      "asof": "2026-12-26"
     },
     {
       "label": "rankwant · CI",
@@ -495,8 +495,8 @@
     },
     {
       "label": "rankwant · Nightly",
-      "ok": false,
-      "asof": "2026-12-26"
+      "ok": true,
+      "asof": "2026-12-27"
     }
   ],
   "evidence": [
@@ -507,7 +507,7 @@
       "decisions": 227,
       "workflows": 9,
       "docs": 834,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "stale": false
     },
     {
@@ -517,7 +517,7 @@
       "decisions": 79,
       "workflows": 1,
       "docs": 278,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "stale": false
     },
     {
@@ -527,25 +527,25 @@
       "decisions": 0,
       "workflows": 2,
       "docs": 74,
-      "asof": "2026-12-26",
+      "asof": "2026-12-27",
       "stale": false
     }
   ],
   "commits": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-26",
+      "repo": "cpstands",
+      "msg": "build: run on Python 3.15 (#39)"
+    },
+    {
+      "date": "2026-12-26",
       "repo": "tulporgo",
-      "msg": "chore(deps): bump astral-sh/setup-uv from 5 to 7 (#9)"
+      "msg": "build: run on Python 3.15 (#73)"
     },
     {
       "date": "2026-12-10",
       "repo": "bot-platform",
       "msg": "chore(lint): ESLint covers the Mini App and the site with the worker's rules (#12)"
-    },
-    {
-      "date": "2026-12-07",
-      "repo": "cpstands",
-      "msg": "ci: remove the self-hosted deploy workflow (ADR-015 superseded) (#32)"
     },
     {
       "date": "2026-12-01",
