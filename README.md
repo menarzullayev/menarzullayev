@@ -50,7 +50,7 @@ validity gate. The sample is small (12 per cell) and one model family does both 
 
 ## Tools
 
-Python · TypeScript · C++17 · SQL · Django · FastAPI · aiogram · React and Next.js · PostgreSQL · Redis · ClickHouse · Docker · GitHub Actions · ONNX · Ambarella CNNGen
+Python · C · C++17 · JavaScript · TypeScript · C# · Java · Kotlin · Go · Rust · PHP · SQL · .NET · Flutter · Django · FastAPI · aiogram · React and Next.js · PostgreSQL · Redis · ClickHouse · Docker · GitHub Actions · ONNX · Ambarella CNNGen
 
 Contact: [LinkedIn](https://linkedin.com/in/NarzullayevMe)
 
