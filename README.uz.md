@@ -50,7 +50,7 @@ yaroqlilik mezonidan o‘tmadi. Tanlama kichik (har katakda 12 ta) va ikkala vaz
 
 ## Vositalar
 
-Python · TypeScript · C++17 · SQL · Django · FastAPI · aiogram · React va Next.js · PostgreSQL · Redis · ClickHouse · Docker · GitHub Actions · ONNX · Ambarella CNNGen
+Python · C · C++17 · JavaScript · TypeScript · C# · Java · Kotlin · Go · Rust · PHP · SQL · .NET · Flutter · Django · FastAPI · aiogram · React va Next.js · PostgreSQL · Redis · ClickHouse · Docker · GitHub Actions · ONNX · Ambarella CNNGen
 
 Aloqa: [LinkedIn](https://linkedin.com/in/NarzullayevMe)
 
